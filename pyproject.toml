@@ -1,0 +1,17 @@
+[project]
+name = "reminders"
+version = "0.1.0"
+description = "A CLI tool for managing reminders with date/time validation and persistent storage."
+requires-python = ">=3.12"
+dependencies = [
+    "click>=8.0",
+]
+
+
+[project.optional-dependencies]
+dev = [
+    "pytest",
+]
+
+[tool.uv]
+package = true
